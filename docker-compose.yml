@@ -1,4 +1,3 @@
-version: '3'
 services:
   jekyll:
     image: jekyll/jekyll:latest
@@ -7,4 +6,12 @@ services:
       - .:/srv/jekyll:cached,delegated
     ports:
       - "4000:4000"
-    command: jekyll serve --host 0.0.0.0
+    command: >-
+      jekyll serve
+      --force_polling
+      --verbose
+      --host 0.0.0.0
+      --port 4000
+      --config _config.yml
+    environment:
+      - JEKYLL_ENV=production # Tùy chọn, hữu ích cho phân biệt môi trường

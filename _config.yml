@@ -11,10 +11,11 @@ description: Personal Blog
 # *** If you're not sure what this mean, then leave this section as it is. Only modify the url and baseurl if you know what you're doing!***
 
 # url is the the website domain URL without a trailing slash
-url: "https://tieppt07.github.io"
+url: "https://tpx.io.vn"
+# absolute_url: true
 
 # baseurl should be an empty string
-#baseurl: ""
+baseurl: ""
 
 # --- Navigation bar options --- #
 
@@ -101,7 +102,7 @@ url-pretty: "tieppt07.github.io"  # eg. "deanattali.com/beautiful-jekyll"
 #gtag: ""
 
 # Fill in your Google Analytics ID to track your website using GA
-google_analytics: "UA-136752117-1"
+google_analytics: "G-5TQZ8P5R34"
 
 # Google Tag Manager ID
 #gtm: ""
